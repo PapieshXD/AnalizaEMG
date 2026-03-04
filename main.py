@@ -32,7 +32,7 @@ segments = {
     "Ćwiczenie 1 (podest)": [(70, 100), (120, 130)],
     "Ćwiczenie 2 (paluszki)": (180, 205),
     "Ćwiczenie 3 (balerinki)": (215, 245),
-    "Ćwiczenie 4 (przysiad - artefakt)": (265, 295)
+    "Ćwiczenie 4 (przysiad - artefakt)": (265, 295)#kutas 
 }
 
 
